@@ -1,0 +1,7 @@
+chest_xray/
+venv/
+.claude/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+CLAUDE.md
